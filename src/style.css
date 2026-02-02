@@ -1,0 +1,25 @@
+@font-face {
+    font-family: bold;
+    src: url(../public/fonts/bold.ttf);
+}
+
+@font-face {
+    font-family: light;
+    src: url(../public/fonts/light.ttf);
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100vh;
+}
+
+nav {
+    font-family: light;
+    font-weight: 600;
+}
